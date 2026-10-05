@@ -8,3 +8,11 @@
 # You’re welcome, but not required, to prompt the user explicitly, as by passing a str of your own as an argument to input.
 
 
+def main():
+    bigLetters = input("Skriv navnet dit med store bokstaver og se hva som skjer: ")
+    transform(bigLetters)
+
+def transform(n):
+    print(str.lower(n))
+
+main()
