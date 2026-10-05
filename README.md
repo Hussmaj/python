@@ -1,2 +1,8 @@
 # python
-Øvelse på python programmering og lære og bruke vs code.
+Øvelse på python programmering, bygge kunnskap innen automatisering. 
+
+## Kurs: 
+
+- CS50’s Introduction to Programming with Python
+
+
