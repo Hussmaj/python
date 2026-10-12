@@ -1,1 +1,18 @@
+def main():
+    camelCase = input("Camelcase: ")
+    snakeCase = checkCamel(camelCase)
 
+    print("snake_case:", snakeCase)
+
+def checkCamel(n):
+  
+    #Lager en tom streng som heter snakeCase, gjennom loopen legger jeg til og sjekker 1 og 1 bokstav.
+    snakeCase = ""
+    for bokstav in n:
+            if bokstav.isupper():
+                snakeCase = snakeCase + "_" + bokstav.lower()
+            else:
+               snakeCase = snakeCase + bokstav               
+    return snakeCase
+
+main()
