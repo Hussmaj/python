@@ -6,26 +6,23 @@
 
 ##only integers, and accept on these integers (5 cents, 10 scents, 25 cents)
 
-
 def main():
-    
-    coin = int(input("Insert coin: "))
-    checkCoin()
 
-def checkCoin(coin):
+    cokePrice = 50
+    paidIN = 0
 
-    insertedPrice = 0
-    cokePrice = coin + insertedPrice
+    while paidIN < cokePrice:
+        leftAmount = cokePrice - paidIN
+        print("Amount due: ", leftAmount)
+        coin = int(input("Insert coin: "))
 
-    while cokePrice < 50:
-        if (coin != 5 and coin != 10 and coin != 25):
-            print(coin)
-            print("Invalid coin. We only accept: (5 cents, 10 scents, 25 cents)")
-        elif :
-            totalPrice = cokePrice + coin
-            print("Amount due: ", )
-            print("Total pris: ", totalPrice)
+        if(coin == 5 or coin == 10 or coin == 25):
+           paidIN = paidIN + coin
         else:
-            print("Change Owned: ")
-        continue
+            print("Invalid coin. We only accept: (5 cents, 10 scents, 25 cents)")
+     
+        change = paidIN - cokePrice
+        print("Change:", change)
+    
+
 main()
