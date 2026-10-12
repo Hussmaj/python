@@ -7,12 +7,12 @@ def main():
 def checkCamel(n):
   
     #Lager en tom streng som heter snakeCase, gjennom loopen legger jeg til og sjekker 1 og 1 bokstav.
-    snakeCase = ""
+    redigertCamelCase = ""
     for bokstav in n:
             if bokstav.isupper():
-                snakeCase = snakeCase + "_" + bokstav.lower()
+                redigertCamelCase = redigertCamelCase + "_" + bokstav.lower()
             else:
-               snakeCase = snakeCase + bokstav               
-    return snakeCase
+               redigertCamelCase = redigertCamelCase + bokstav               
+    return redigertCamelCase
 
 main()
