@@ -1,5 +1,8 @@
 # python
-Øvelse på python programmering, bygge kunnskap innen automatisering. 
+Øvelse på python programmering, med ett mål å bruke språket til automatisering av oppgaver og konfigurering av nettverk. 
+
+## 
+
 
 ## Kurs: 
 
