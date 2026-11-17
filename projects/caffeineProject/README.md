@@ -17,7 +17,7 @@ Minske koffien inntakk og ha kontroll på antall kopper du drikker
 
 ## Grenser og regler
 
-Koffien dags grense: 400 mg koffein per dag  
-Antall kopper per dag: 3 til 5 kopper vanlig kaffe.
+**Koffien dags grense:** 400 mg koffein per dag    
+**Antall kopper per dag:** 3 til 5 kopper vanlig kaffe.
 
 
