@@ -7,8 +7,7 @@ https://www.youtube.com/playlist?list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW
 
 ## Linker til prosjektene
 
-* Daglig kaffe inntakk
-
+* [Daglig kaffe inntakk](projects/caffeineProject/README.md)
 
 ## Kurs: 
 
