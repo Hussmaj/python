@@ -15,6 +15,9 @@ Minske koffien inntakk og ha kontroll på antall kopper du drikker
 * Programmet spør deg om hvor mange kopper du har drukket idag.  
 * Programmet svarer tilbake med hvor mye koffien du har fått i deg og hvor mye du ligger mot dagsgrensa.  
 
-## Grenser
+## Grenser og regler
 
-Koffien dags grense: For friske voksne er en total mengde på opptil 400 mg koffein per dag trygt, noe som tilsvarer omtrent 3 til 5 kopper vanlig kaffe.
+Koffien dags grense: 400 mg koffein per dag
+Antall kopper per dag: 3 til 5 kopper vanlig kaffe.
+
+
