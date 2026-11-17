@@ -1,9 +1,6 @@
-# python
-Øvelse på python programmering, med ett mål å bruke språket til automatisering av oppgaver og konfigurering av nettverk. 
+# Python Prosjekter 
 
-## Python Prosjekter 
-
-Dette prosjektet går ut på å lage scripts for å automatiserte oppgaver.
+Øvelse på python programmering, med ett mål å bruke språket til automatisering av oppgaver og til senere lære om hvordan man konfigurerer nettverk ved hjelp av python. 
 
 Underveis ser jeg på denne videon her, som baserer seg på boken "Automate the Boring Stuff with Python"  
 https://www.youtube.com/playlist?list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW
