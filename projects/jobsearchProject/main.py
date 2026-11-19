@@ -1,14 +1,14 @@
 from prettytable import PrettyTable
-from table import showTableContents, addTable
+from table import showTableContents, addTable, createDatabase
 
 
 def main():
+    createDatabase()
     print("Here is your current job table")
     showTableContents()
-    #print out table
 
-    answer = checkAnswer()
-    print(answer)
+    checkAnswer()
+    #print(answer)
 
 def checkAnswer():
 
@@ -17,11 +17,12 @@ def checkAnswer():
         
         if answer == "Y":
             addTable()
-            return showTableContents()
+            showTableContents()
+            return
         elif answer == "N":
             return "Good luck with the job search :)"
         else:
             print("You can only type 'Y' or 'N'")
 
-
-main()
+if __name__ == "__main__":
+    main()
