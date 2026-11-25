@@ -35,11 +35,52 @@ Using pyton, we work smarter not harder (Efficenty, accuracy, scalability)
 
 **Example of automation tools and libraries:**
 
-1. Task Scheduler: Built inn windows tool to enable scheduling of scripts to run automatically at specified times for tasks like backups and maintenance.  
-2. Crontab: Built inn Linux and MacOS tool to enable scheduling of scripts to run automatically at specified times for tasks like backups and maintenance.  
-3. Selenium: Automates web browser tasks such as data scraping and testing.
-4. Beautiful Soup: Beautiful Soup is a Python library used for parsing and extracting data from HTML and XML web pages.
-5. Requests: The Requests library in Python is used for making HTTP requests to interact with web services and APIs. Its role in automation includes: Sending GET, POST, and other HTTP requests to retrieve or send data over the web.    
-6. Schedule: Schedule is a simple library to schedule Python functions or scripts to run at specific times or intervals.  
-7. PyAutoGUI: PyAutoGUI is a library to control the mouse and keyboard programmatically.     
-  
+1. Task Scheduler: Built inn windows tool to enable scheduling of scripts to run automatically at specified times for tasks like backups and maintenance.
+    
+3. Crontab: Built inn Linux and MacOS tool to enable scheduling of scripts to run automatically at specified times for tasks like backups and maintenance.
+
+5. Selenium: Automates web browser tasks such as data scraping and testing.
+
+7. Beautiful Soup: Beautiful Soup is a Python library used for parsing and extracting data from HTML and XML web pages.
+
+9. Requests: The Requests library in Python is used for making HTTP requests to interact with web services and APIs. Its role in automation includes: Sending GET, POST, and other HTTP requests to retrieve or send data over the web.
+    
+11. Schedule: Schedule is a simple library to schedule Python functions or scripts to run at specific times or intervals.
+    
+13. PyAutoGUI: PyAutoGUI is a library to control the mouse and keyboard programmatically.
+
+## Robotic Process Automation (RPA)
+
+Imagine a team of tireless digital assistants working around the clock, flawlessly executing repetitive tasks that once consumed countless hours of human effort.  
+
+One of the most common concerns surrounding RPA is the fear of widespread job losses. While it's undeniable that RPA can automate specific tasks that were once the domain of human workers, it's equally important to view this shift through a lens of opportunity.  
+RPA, at its core, is about optimizing processes and freeing human potential.  
+
+As businesses become more efficient and streamlined through automation, they gain a competitive edge, which can lead to growth and expansion. This growth, in turn, often creates new roles and opportunities that leverage these human skills, ensuring that the workforce evolves alongside technology.  
+
+Furthermore, history has shown us that technological advancements often lead to the creation of entirely new industries and job categories that we couldn't have imagined before.
+
+Envision a world where mundane and repetitive tasks are seamlessly handled by intelligent bots, leaving us free to focus on innovation, creativity, and forging meaningful connections. 
+
+RPA is not just about automating tasks; it's about unlocking human potential, fostering creativity, and paving the way for a future where we can focus on what truly matters - solving complex problems, building meaningful connections, and making a positive impact on the world.  
+
+
+## Identifying automation opportunities
+
+Analyze given tasks to identify repetitive actions, potential errors, and areas where effiency or accurency could be improved thrugh automation.  
+
+### What are the charachterisitics of a automation mindset? 
+1. Curosity and questioning
+2. Problem-solving skills. When encouting a problem, we see it as a challenge to overcome and opportunity to improve.
+3. Attention to detail (Look for patterns)
+4. Continues learning, learning new tools to make work easier and more efficent.
+
+
+### Approaching tasks with an automation mindset
+
+1. Look for patterns, something that you always.  
+2. Look for and identify repetetive actions.  
+3. Seek areas for improvement.
+
+
+
