@@ -8,7 +8,6 @@ Is this task something that i do everyday or once in a while? if its once or twi
 A daily/weekly task on the other hand could be a prime candidate for automation.
 Understand the recurrence of the task and see if the time being saved is worth t. 
 
-
 ## 2. How complex is the task?
 
 Complexity of the task is a significant role in determining its sutability for automation.
@@ -59,16 +58,3 @@ Automation can lead to job displacement or changes in roles and responsibilities
 ## 10. Is the technology available and mature enough?
 
  While Python is a versatile and powerful language with a rich ecosystem of libraries for automation, some tasks might require specialized tools or technologies that are still in development or might not be readily accessible.
-
- 
-
-
-
-
-
-
-
-
-
-
- 
