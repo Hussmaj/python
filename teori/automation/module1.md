@@ -4,7 +4,9 @@
 
 By automating routine tasks, businesses can free up resources to invest in innovation and expansion, which can ultimately create more jobs in the long run. 
 
-As automation often involves collecting and using a lot of personal data, it's important to protect people's privacy and keep their information safe
+As automation often involves collecting and using a lot of personal data, it's important to protect people's privacy and keep their information safe.
+
+By accepting automation but also being aware of its potential impact, we can create a world where technology helps us do more, encourages new ideas, and ultimately makes our lives better.
 
 Effiency: 
 - Can do repetitive tasks
