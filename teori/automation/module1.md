@@ -2,6 +2,8 @@
 
 ## Why automation matters:
 
+By automating routine tasks, businesses can free up resources to invest in innovation and expansion, which can ultimately create more jobs in the long run. 
+
 Effiency: 
 - Can do repetitive tasks
 - Consistent precise results, no errors
