@@ -4,6 +4,8 @@
 
 By automating routine tasks, businesses can free up resources to invest in innovation and expansion, which can ultimately create more jobs in the long run. 
 
+As automation often involves collecting and using a lot of personal data, it's important to protect people's privacy and keep their information safe
+
 Effiency: 
 - Can do repetitive tasks
 - Consistent precise results, no errors
