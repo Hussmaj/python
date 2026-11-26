@@ -1,0 +1,10 @@
+# Oppsett av wokring enviroment og feilsøking
+
+Windows PowerShell har en sikkerhetsinnstilling som blokkerer kjøring av PowerShell-skript som standard i ditt miljø.
+
+Etter og ha satt opp det virtuellemiljøet som jeg skal arbeide i, så fikk jeg ikke aktivert med kommandoen: activate. Fordi, Windows PowerShell har en sikkerhetsinnstilling som blokkerer kjøring av PowerShell-skript som standard i ditt miljø.
+
+Jeg kjørte kommandoen for å kunne aktivere miljøet:
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
