@@ -1,10 +1,10 @@
 
 # Oppsett av virtuelt arbeidsmiljø og feilsøking av oppsett
 
-## Feilsøking - Aktivering av virtuelle jobb miljøet
-Windows PowerShell har en sikkerhetsinnstilling som blokkerer kjøring av PowerShell-skript som standard i ditt miljø.
+## Feilsøking - Aktivering av det virtuelle jobb miljøet
 
-Etter og ha satt opp det virtuellemiljøet som jeg skal arbeide i, så fikk jeg ikke aktivert med kommandoen: activate. Fordi, Windows PowerShell har en sikkerhetsinnstilling som blokkerer kjøring av PowerShell-skript som standard i ditt miljø.
+Windows PowerShell har en sikkerhetsinnstilling som blokkerer kjøring av PowerShell-skript som standard i ditt miljø.  
+Etter og ha satt opp det virtuellemiljøet som jeg skal arbeide i, så fikk jeg ikke aktivert med kommandoen: ./Activate. Fordi, Windows PowerShell har en sikkerhetsinnstilling som blokkerer kjøring av PowerShell-skript som standard i ditt miljø.
 
 **Jeg kjørte kommandoen for å kunne aktivere miljøet:**
 
