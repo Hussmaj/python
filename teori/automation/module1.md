@@ -85,5 +85,12 @@ Analyze given tasks to identify repetitive actions, potential errors, and areas 
 An automation mindset is about identifying reptitive tasks and letting your computer handle them. This allows us to work smarter and not harder, giving us space to unlock new ideas of innovation and become more productivity.
 
 
+## Virutal enviroments:
+
+Virtual environments are self-contained pockets, like terrariums, each housing its own separate ​ecosystem of tools and libraries. ​This isolation prevents the dependencies of one project from interfering with those of another. ​Let's say you're working on several Python projects, and each one has a different set ​of libraries, tools, and version requirements.   
+
+Virtual environments help you keep your projects organized, isolated, and running smoothly. Each virtual environment contains everything that project needs and keeps it ​isolated from the system and from other projects. ​They give you granular control over the following core components
+
+
 
 
