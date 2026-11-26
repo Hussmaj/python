@@ -1,5 +1,5 @@
 
-# Oppsett av wokring enviroment og feilsøking
+# Oppsett av virtuelt arbeidsmiljø og feilsøking av oppsett
 
 Windows PowerShell har en sikkerhetsinnstilling som blokkerer kjøring av PowerShell-skript som standard i ditt miljø.
 
