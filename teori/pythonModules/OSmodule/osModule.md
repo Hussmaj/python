@@ -2,7 +2,7 @@
 
 The os module allows Python to communicate with your computer's operating system and perform tasks involving files, folders, and directories.
 
-### If you want to:
+## If you want to:
 
 * Create a folder.  
 * Delete a file.  
@@ -15,24 +15,24 @@ Instead of doing these things manually, you can write Python code to do them for
 
 Import the OS module: import os
 
-**Creating a file or folder:** 
+### Creating a file or folder:
 os.mkdir("newFolder") — Create a folder
 
 os.mknod("notes.txt") - Creates a file
 
-**Deleting a file or folder:**
+### Deleting a file or folder:
 
 os.rmdir() - Delete an empty folder. Important: The folder must be empty.
 
 os.remove() - Deletes a file. 
 
-**Renaming and moving files:**
+### Renaming and moving files:
 
 os.rename("old_name.txt", "new_name.txt") - Renaming file
 
 os.rename("notes.txt", "MyFolder/notes.txt") - Moving file to another folder
 
-**Navigating get current dir or change current dir:**
+### Navigating get current dir or change current dir:
 
 os.getcwd() — Get current working directory
 
@@ -40,7 +40,7 @@ os.chdir() — Change current working directory
 
 os.listdir() — List files and folders
 
-**Getting information about files using**
+### Getting information about files using:
 
 Sometimes you don't just want to find a file. You want to know more about it.
 
@@ -82,9 +82,7 @@ print(stat.filemode(info.st_mode))
 
 Possible output: -rw-r--r--
 
-
-**Path manipulation using os.path**
-
+### Path manipulation using os.path
 
 **Example 1: os.path.join() — Combine paths**   
 path = os.path.join("Documents", "notes.txt")
