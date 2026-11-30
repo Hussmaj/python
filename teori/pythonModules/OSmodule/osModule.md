@@ -12,7 +12,7 @@ The os module allows Python to communicate with your computer's operating system
 * Move between folders.
 
 Instead of doing these things manually, you can write Python code to do them for you.
-
+### Importting the OS module  
 Import the OS module: import os
 
 ### Creating a file or folder:
