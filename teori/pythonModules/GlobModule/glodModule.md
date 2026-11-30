@@ -19,8 +19,8 @@ print(files)
 
 ## Understanding wildcards
 
-Wildcard: Meaning:                     Example:
-
-*	        Any number of characters	   *.txt  
-?        	Exactly one character	       file?.txt  
-[ ]	      One character from a set	   file[12].txt  
+| Wildcard | Meaning | Example |
+|---|---|---|
+| `*` | Any number of characters | `*.txt` |
+| `?` | Exactly one character | `file?.txt` |
+| `[ ]` | One character from a set | `file[12].txt` |
