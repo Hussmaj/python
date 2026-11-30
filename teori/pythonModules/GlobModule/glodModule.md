@@ -24,3 +24,17 @@ print(files)
 | `*` | Any number of characters | `*.txt` |
 | `?` | Exactly one character | `file?.txt` |
 | `[ ]` | One character from a set | `file[12].txt` |
+
+## Recursive searching
+
+What if you want to search inside subfolders too?
+
+files = glob.glob("**/*.py", recursive=True)
+
+## Searching for multiple file types
+
+files = glob.glob("*.txt") + glob.glob("*.pdf")
+
+## Complex pattern matching
+
+glob.glob("data/202*/sales_*.csv")
