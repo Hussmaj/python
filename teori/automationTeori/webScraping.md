@@ -2,7 +2,7 @@
 
 ## What is Web Scraping
 
-Web scraping is described as a digital assistant or robot that visits websites to collect specific information efficiently.
+Web scraping is an automated technique used to extract data from websites quickly. It is useful for price monitoring and market research.  
 It automates the process of copying data from many web pages quickly, much faster than manual copying and pasting.
 
 ## How Web Scraping Works
