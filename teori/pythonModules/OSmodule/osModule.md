@@ -2,6 +2,8 @@
 
 The os module allows Python to communicate with your computer's operating system and perform tasks involving files, folders, and directories.
 
+The os module lets Python interact with your computer's file system. It helps you create, delete, rename, move, inspect and navigate files and folders. Once you understand these functions, automating file management becomes much easier.
+
 ## If you want to:
 
 * Create a folder.  
