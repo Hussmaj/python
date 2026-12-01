@@ -33,6 +33,7 @@ def createFolders(mappe):
             if not os.path.exists(maalSti):
             #Flytter filen til riktig årsmapppe
                 shutil.move(filSti, yearMappe)
+            # Dukker det opp duplikater så plasseres disse i en egen mappe for å ikke overskrive
             else:
                 binMappe = os.path.join(mappe, "Duplicates")
                 os.makedirs(binMappe, exist_ok=True)
