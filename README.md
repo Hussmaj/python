@@ -2,8 +2,10 @@
 
 Øvelse på python programmering, med ett mål å bruke språket til automatisering av oppgaver og til senere lære om hvordan man konfigurerer nettverk ved hjelp av python. 
 
-Underveis ser jeg på denne videon her, som baserer seg på boken "Automate the Boring Stuff with Python"  
-https://www.youtube.com/playlist?list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW
+## Lære stoff
+"Automate the Boring Stuff with Python" Link: https://www.youtube.com/playlist?list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW  
+"Automation and Scripting with Python" - Coursera Kurs  
+"CS50’s Introduction to Programming with Python" - Harvard Python Tutorial  
 
 ## Linker til prosjektene
 
@@ -12,9 +14,5 @@ https://www.youtube.com/playlist?list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW
 * [File organisering](projects/fileOrganizer/main.py) - Sorterer filer in 4 mapper: CV, Images, PDF og Komprimerte mapper.
 * [File organisering v02](projects/fileOrganizer/newMain.py) - Denne filene basert på hvilke årstall de er opprettet.
 
-
-## Kurs: 
-
-- CS50’s Introduction to Programming with Python
 
 
