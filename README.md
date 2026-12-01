@@ -9,8 +9,8 @@ https://www.youtube.com/playlist?list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW
 
 * [Daglig kaffe inntakk program](projects/caffeineProject/README.md)
 * [Jobb søking oversikt program](projects/jobsearchProject/README.md)
-* [File organisering](projects/fileOrganizer/main.py)
-* [File organisering v02](projects/fileOrganizer/newMain.py) sdsadsad
+* [File organisering](projects/fileOrganizer/main.py) - Sorterer filer in 4 mapper: CV, Images, PDF og Komprimerte mapper.
+* [File organisering v02](projects/fileOrganizer/newMain.py) - Denne filene basert på hvilke årstall de er opprettet.
 
 
 ## Kurs: 
