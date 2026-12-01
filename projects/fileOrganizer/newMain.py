@@ -42,4 +42,6 @@ def createFolders(mappe):
 
 #def sortFolder():
 
+#Denne funksjonen skal sortere ytteligere inne i filene til å plassere de i måned mapper, for bedre sortering.
+
 main()
