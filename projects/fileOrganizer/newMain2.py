@@ -10,7 +10,6 @@ def main():
 
     createYearFolders(mappe)
     print("Everything is sorted :)")
-    #sortFolder()
 
 def createYearFolders(mappe):
 
