@@ -18,4 +18,4 @@
 ## Lære stoff
 "Automate the Boring Stuff with Python" Link: https://www.youtube.com/playlist?list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW  
 "Automation and Scripting with Python" - Coursera Kurs  
-"CS50’s Introduction to Programming with Python" - Harvard Python Tutorial  
+"CS50’s Introduction to Programming with Python" - Python Tutorial  
