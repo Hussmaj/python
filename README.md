@@ -13,7 +13,9 @@
 * [Daglig kaffe inntakk program](projects/caffeineProject/README.md)
 * [Jobb søking oversikt program](projects/jobsearchProject/README.md)
 * [File organisering](projects/fileOrganizer/main.py) - Sorterer filer in 4 mapper: CV, Images, PDF og Komprimerte mapper.
-* [File organisering v02](projects/fileOrganizer/newMain.py) - Denne filene basert på hvilke årstall de er opprettet.
+* [File organisering v02](projects/fileOrganizer/newMain.py) - Denne sorterer filene basert på hvilke årstall de er opprettet.
+* [File organisering v03](projects/fileOrganizer/newMain2.py) - Denne sorterer filene basert på hvilke årstall og måndte.
+
 
 ## Lære stoff
 "Automate the Boring Stuff with Python" Link: https://www.youtube.com/playlist?list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW  
