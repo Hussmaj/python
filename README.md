@@ -1,13 +1,19 @@
 # Python Prosjekter 
 
-Øvelse på python programmering, med ett mål å bruke språket til automatisering av oppgaver og til senere lære om hvordan man konfigurerer nettverk ved hjelp av python. 
+Øvelse på python programmering, med ett mål å bruke språket til automatisering av tidskrevende og repetitive arbeidsoppgaver.
+
 
 ## Læringsmål:
 * Filmanipulering (hente ut informasjon om filer, lese filstier og flytte filer).
 * Mappehåndtering (opprette, organisere og sortere mapper).
 * Bruke Python-biblioteker som os, shutil, pathlib og datetime.
 * Bruke loops for å behandle flere filer automatisk.
-* API-Integrasjon
+  
+* **API-integrasjon:**
+- Forstå hva et API er, og hvordan Python kan kommunisere med eksterne API-er.  
+- Sende HTTP-forespørsler med requests.  
+- Motta og behandle JSON-data fra API-er.  
+- Hente ut relevant informasjon fra dictionaries og  
 
 ## Linker til prosjektene
 
@@ -17,7 +23,6 @@
 * [File organisering v02](projects/fileOrganizer/newMain.py) - Denne sorterer filene basert på hvilke årstall de er opprettet.
 * [File organisering v03](projects/fileOrganizer/newMain2.py) - Denne sorterer filene basert på hvilke årstall og måndte.
 * [Weather program](projects/weatherProject/main.py) - Denne forteller om dagens Værvarsel i Oslo(Temperatur, Luftfuktighet, Vind hastighet og Retning)
-
 
 
 ## Lære stoff
