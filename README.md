@@ -15,6 +15,8 @@
 * [File organisering](projects/fileOrganizer/main.py) - Sorterer filer in 4 mapper: CV, Images, PDF og Komprimerte mapper.
 * [File organisering v02](projects/fileOrganizer/newMain.py) - Denne sorterer filene basert på hvilke årstall de er opprettet.
 * [File organisering v03](projects/fileOrganizer/newMain2.py) - Denne sorterer filene basert på hvilke årstall og måndte.
+* [Weather program](projects/weatherProject/main.py) - Denne forteller om dagens Værvarsel i Oslo(Temperatur, Luftfuktighet, Vind hastighet og Retning)
+
 
 
 ## Lære stoff
