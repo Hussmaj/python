@@ -5,6 +5,14 @@
 Målet med prosjektet er å bygge opp god kompetanse innen Python-programmering, slik at jeg blir tryggere på å bruke programmering til å løse praktiske oppgaver, automatisere arbeid og utvikle egne løsninger.
 Jeg ønsker å lære mer om hvordan Python fungerer i praksis, bli kjent med ulike biblioteker og verktøy, og utvikle ferdigheter som jeg kan bruke videre i fremtidige prosjekter.
 
+## Linker til prosjektene
+* [Daglig kaffe inntakk program](projects/caffeineProject/README.md)
+* [Jobb søking oversikt program](projects/jobsearchProject/README.md)
+* [File organisering](projects/fileOrganizer/main.py) - Sorterer filer in 4 mapper: CV, Images, PDF og Komprimerte mapper.
+* [File organisering v02](projects/fileOrganizer/newMain.py) - Denne sorterer filene basert på hvilke årstall de er opprettet.
+* [File organisering v03](projects/fileOrganizer/newMain2.py) - Denne sorterer filene basert på hvilke årstall og måndte.
+* [Weather program](projects/weatherProject/main.py) - Denne forteller om dagens Værvarsel i Oslo(Temperatur, Luftfuktighet, Vind hastighet og Retning)
+
 ## Læringsutbytte:
 **Filmanipulering**
 - Hente ut informasjon om filer,lese filstier og flytte filer.  
@@ -21,15 +29,6 @@ Jeg ønsker å lære mer om hvordan Python fungerer i praksis, bli kjent med uli
 - Sende HTTP-forespørsler med requests.  
 - Motta og behandle JSON-data fra API-er.  
 - Hente ut relevant informasjon fra dictionaries og  
-
-## Linker til prosjektene
-* [Daglig kaffe inntakk program](projects/caffeineProject/README.md)
-* [Jobb søking oversikt program](projects/jobsearchProject/README.md)
-* [File organisering](projects/fileOrganizer/main.py) - Sorterer filer in 4 mapper: CV, Images, PDF og Komprimerte mapper.
-* [File organisering v02](projects/fileOrganizer/newMain.py) - Denne sorterer filene basert på hvilke årstall de er opprettet.
-* [File organisering v03](projects/fileOrganizer/newMain2.py) - Denne sorterer filene basert på hvilke årstall og måndte.
-* [Weather program](projects/weatherProject/main.py) - Denne forteller om dagens Værvarsel i Oslo(Temperatur, Luftfuktighet, Vind hastighet og Retning)
-
 
 ## Lære stoff
 "Automate the Boring Stuff with Python" Link: https://www.youtube.com/playlist?list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW  
