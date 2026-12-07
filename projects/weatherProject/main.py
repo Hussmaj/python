@@ -5,6 +5,7 @@ import json
 def main():
     print("Welcome to weather app")
     getTemp()
+    getApparentTemp()
     getHumidity()
     getWindSpeed()
     getWindDirection()
@@ -20,7 +21,6 @@ def getTemp():
         #print(json.dumps(data,indent=4))
         temperature = data["current"]["temperature_2m"]
         print("The temperature in Oslo is:", temperature, "°C")
-        getApparentTemp()
     else:
         print("Error: Recieved status code: ", temp.status_code)
 
@@ -90,4 +90,3 @@ def getApparentTemp():
 
 if __name__ == "__main__":
     main()
-    
