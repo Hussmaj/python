@@ -6,7 +6,8 @@
 * Filmanipulering (hente ut informasjon om filer, lese filstier og flytte filer).
 * Mappehåndtering (opprette, organisere og sortere mapper).
 * Bruke Python-biblioteker som os, shutil, pathlib og datetime.
-* Bruke loops for å behandle flere filer automatisk.  
+* Bruke loops for å behandle flere filer automatisk.
+* API-Integrasjon
 
 ## Linker til prosjektene
 
