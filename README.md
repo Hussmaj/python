@@ -6,14 +6,14 @@ Målet med prosjektet er å bygge opp god kompetanse innen Python-programmering,
 Jeg ønsker å lære mer om hvordan Python fungerer i praksis, bli kjent med ulike biblioteker og verktøy, og utvikle ferdigheter som jeg kan bruke videre i fremtidige prosjekter.
 
 ## Læringsutbytte:
-**Filmanipulering**  
+**Filmanipulering**
 - Hente ut informasjon om filer,lese filstier og flytte filer.  
 - Bruke loops for å behandle flere filer automatisk.
     
-**Mappehåndtering**  
+**Mappehåndtering**
 - opprette, organisere og sortere mapper.
 
-**Python-biblioteker**  
+**Python-biblioteker**
 - os, shutil, pathlib og datetime.  
   
 **API-integrasjon:**
