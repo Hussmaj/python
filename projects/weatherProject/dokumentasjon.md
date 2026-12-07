@@ -1,9 +1,4 @@
-# Dokumentasjon av hvert prosjekt
-- Hvert prosjekt har fått en liten beskrivelse av programmet
-- Teknologier brukt
-- Feilsøking
-- Resultat
-
+# Dokumentasjon
 ## Vær program
 ### Beskrivelse: 
 Utviklet ett lite program som henter ut værdata fra et eksternt API. Funksjonene i programmet henter blant annet temperatur,følessom temperatur, luftfuktighet, vindhastighet og vindretning
