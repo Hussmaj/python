@@ -15,12 +15,12 @@ def getTemp():
     temp = requests.get(url)
 
     if temp.status_code == 200:
-        print("Data is retrieved")
         #API-et returnerer JSON response, og får å kunne lese dataen så må JSON-responsen konverteres til en Python dictionary.
         data = temp.json()
         #print(json.dumps(data,indent=4))
         temperature = data["current"]["temperature_2m"]
         print("The temperature in Oslo is:", temperature, "°C")
+        getApparentTemp()
     else:
         print("Error: Recieved status code: ", temp.status_code)
 
@@ -43,7 +43,7 @@ def getWindSpeed():
         data = speed.json()
         #print(json.dumps(data, indent=4))
         windSpeed = data["current"]["wind_speed_10m"]
-        print("The wind speed in Oslo is:", windSpeed, "km/s")
+        print("The wind speed in Oslo is:", windSpeed, "m/s")
     else:
         print("Error: Could not fetch data, recieved status code: ", speed.status_code)
 
@@ -56,7 +56,6 @@ def getWindDirection():
         #print(json.dumps(data, indent=4))
         wind_degrees = data["current"]["wind_direction_10m"]
         windDirectionConverter(wind_degrees)
-        #print("The wind is going direction: ", direction[ind)
     else:
         print("Error: Could not fetch data, recieved status code: ", direction.status_code)
 
@@ -76,5 +75,19 @@ def windDirectionConverter(n):
 
     print("The wind is blowing from:", directions[index])
 
+def getApparentTemp():
+    url = "https://api.open-meteo.com/v1/forecast?latitude=59.91273&longitude=10.74609&current=apparent_temperature&wind_speed_unit=ms"
+
+    apparent = requests.get(url)
+
+    if apparent.status_code == 200:
+        data = apparent.json()
+        #print(json.dumps(data, indent=4))
+        feelslike = data["current"]["apparent_temperature"]
+        print("The temperature feels like:", feelslike, "°C")
+    else:
+        print("Error: Could not fetch data, recieved status code: ", apparent.status_code)
+
 if __name__ == "__main__":
     main()
+    
