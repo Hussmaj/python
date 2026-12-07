@@ -4,12 +4,17 @@
 
 
 ## Læringsmål:
-* Filmanipulering (hente ut informasjon om filer, lese filstier og flytte filer).
-* Mappehåndtering (opprette, organisere og sortere mapper).
-* Bruke Python-biblioteker som os, shutil, pathlib og datetime.
-* Bruke loops for å behandle flere filer automatisk.
+**Filmanipulering**  
+- Hente ut informasjon om filer,lese filstier og flytte filer.  
+- Bruke loops for å behandle flere filer automatisk.  
   
-* **API-integrasjon:**
+**Mappehåndtering**  
+- opprette, organisere og sortere mapper.
+
+**Python-biblioteker**  
+- os, shutil, pathlib og datetime.  
+  
+**API-integrasjon:**
 - Forstå hva et API er, og hvordan Python kan kommunisere med eksterne API-er.  
 - Sende HTTP-forespørsler med requests.  
 - Motta og behandle JSON-data fra API-er.  
