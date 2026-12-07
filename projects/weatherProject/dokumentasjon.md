@@ -1,0 +1,1 @@
+Jeg har implementert flere funksjoner i Python-programmet som henter værdata fra et eksternt API. Funksjonene henter blant annet temperatur, luftfuktighet, vindhastighet, vindretning og følt temperatur. Gjennom dette har jeg fått praktisk erfaring med API-integrasjon, behandling av JSON-data og bruk av funksjoner i Python.
