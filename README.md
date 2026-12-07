@@ -2,15 +2,14 @@
 Øvelse på python programmering, med ett mål å bruke språket til automatisering av tidskrevende og repetitive arbeidsoppgaver.
 
 ## Læringsmål:
-
 Målet med prosjektet er å bygge opp god kompetanse innen Python-programmering, slik at jeg blir tryggere på å bruke programmering til å løse praktiske oppgaver, automatisere arbeid og utvikle egne løsninger.
 Jeg ønsker å lære mer om hvordan Python fungerer i praksis, bli kjent med ulike biblioteker og verktøy, og utvikle ferdigheter som jeg kan bruke videre i fremtidige prosjekter.
 
 ## Læringsutbytte:
 **Filmanipulering**  
 - Hente ut informasjon om filer,lese filstier og flytte filer.  
-- Bruke loops for å behandle flere filer automatisk.  
-  
+- Bruke loops for å behandle flere filer automatisk.
+    
 **Mappehåndtering**  
 - opprette, organisere og sortere mapper.
 
