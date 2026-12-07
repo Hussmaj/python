@@ -1,11 +1,9 @@
 # Python Prosjekter 
-
 Øvelse på python programmering, med ett mål å bruke språket til automatisering av tidskrevende og repetitive arbeidsoppgaver.
 
 ## Læringsmål:
 
 Målet med prosjektet er å bygge opp god kompetanse innen Python-programmering, slik at jeg blir tryggere på å bruke programmering til å løse praktiske oppgaver, automatisere arbeid og utvikle egne løsninger.
-
 Jeg ønsker å lære mer om hvordan Python fungerer i praksis, bli kjent med ulike biblioteker og verktøy, og utvikle ferdigheter som jeg kan bruke videre i fremtidige prosjekter.
 
 ## Læringsutbytte:
@@ -26,7 +24,6 @@ Jeg ønsker å lære mer om hvordan Python fungerer i praksis, bli kjent med uli
 - Hente ut relevant informasjon fra dictionaries og  
 
 ## Linker til prosjektene
-
 * [Daglig kaffe inntakk program](projects/caffeineProject/README.md)
 * [Jobb søking oversikt program](projects/jobsearchProject/README.md)
 * [File organisering](projects/fileOrganizer/main.py) - Sorterer filer in 4 mapper: CV, Images, PDF og Komprimerte mapper.
