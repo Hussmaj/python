@@ -51,6 +51,5 @@ def windDirectionConverter(n):
     index = round(n / 45) % 8
     print("The wind is blowing from:", directions[index])
 
-
 if __name__ == "__main__":
     main()
