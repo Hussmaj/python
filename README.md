@@ -13,6 +13,8 @@ Jeg ønsker å lære mer om hvordan Python fungerer i praksis, bli kjent med uli
 * [File organisering v03](projects/fileOrganizer/newMain2.py) - Denne sorterer filene basert på hvilke årstall og måndte.
 * [Weather program](projects/weatherProject/main.py) - Denne forteller om dagens Værvarsel i Oslo(Temperatur, Luftfuktighet, Vind hastighet og Retning)
 * [Weather program v02](projects/weatherProject/main.py) - Forberedet og mer strukturert kode
+* [Weather program v03](projects/weatherProject/main3.py)
+  Brukeren skriver inn en by. Programmet slår den opp i Open-Meteos geokoding-API, henter ut breddegrad, lengdegrad og navn fra første treff, og bruker koordinatene til å hente været fra forecast-API-et. Til slutt skriver det ut temperaturen for byen.
 
 
 ## Læringsutbytte:
