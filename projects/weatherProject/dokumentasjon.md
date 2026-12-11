@@ -29,6 +29,9 @@ Jeg har også brukt parametere til å dele data mellom funksjonene. Dette gjør 
 
 ### Oppdatert versjon v03:
 
-Parsing av Url. 
 I denne versjonen lar jeg brukeren av programmet velge selv hvilken by de ønsker og få værdata.
->>>>>>> 0675fc474c8c70f2a7d1142b2a4475239765e53a
+- Brukeren skriver inn en by.
+- Programmet slår den opp i Open-Meteos geokoding-API, henter ut breddegrad, lengdegrad og navn fra første treff, og bruker koordinatene til å hente været fra forecast-API-et.
+- Til slutt skriver det ut temperaturen for byen.
+
+
