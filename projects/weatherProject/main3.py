@@ -1,4 +1,3 @@
-##Weather extracting
 import requests
 from urllib.parse import parse_qs, urlencode, urlparse
 import json
