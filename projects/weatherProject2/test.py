@@ -25,7 +25,6 @@ def main():
 #Henter ut alle treff for byen som ble etterspurt av brukeren.
 def getCoordinates():
     name = input("What city do you live in?: ").lower().strip()  
-    #newUrl = getNewUrlCity(name) #Lagrer den nye lagde URL'en i variablen newUrl
     url = "https://geocoding-api.open-meteo.com/v1/search"
 
     params = {}
@@ -51,19 +50,6 @@ def getCoordinates():
                     
     return None
 
-#Lager ny URL, med navnet til byen brukeren spør etter
-'''
-def getNewUrlCity(n):
-    url = "https://geocoding-api.open-meteo.com/v1/search?name=oslo&count=10&language=en&format=json"
-    parsed = urlparse(url)
-    params = parse_qs(parsed.query)
-    
-    params['name'] = n
-
-    newParsed = parsed._replace(query=urlencode(params, doseq=True))
-    newUrl = newParsed.geturl()
-    return newUrl
-'''
 #Denne skal hente ut informasjon for den spesifikke byen brukeren har etterspurt, og returnerer verdiene lat, lon og name 
 def getLatandLong(dataDict):
 
@@ -81,8 +67,6 @@ def getLatandLong(dataDict):
 #Denne funksjonen tar imot lat og longitude som ble hentet ut med funksjonen getLatandLong() for å sette inn verdiene i Url'en som henter ut værdataen.
 def getWeatherData(latitude, longitude):
     url = "https://api.open-meteo.com/v1/forecast"
-    #parsed = urlparse(url)
-    #params = parse_qs(parsed.query)
 
     params = {}
         
@@ -90,9 +74,6 @@ def getWeatherData(latitude, longitude):
     params['longitude'] = longitude
     params['current'] = "apparent_temperature,temperature_2m,wind_speed_10m,wind_direction_10m,relative_humidity_2m"
     params['wind_speed_unit'] = "ms"
-
-    #newParsed = parsed._replace(query=urlencode(params, doseq=True))
-    #newUrl = newParsed.geturl()
 
     try:
         weatherData = requests.get(url, params=params, timeout=TIMEOUT_SECONDS)
