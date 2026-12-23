@@ -1,31 +1,20 @@
 # Værapp
 
-En liten værapp skrevet i Python. Du skriver inn navnet på en by, og appen viser været der akkurat nå:
+Et Python-prosjekt jeg laget for å lære å hente data fra et API og kjøre et program i Docker.
 
-- temperatur
-- følt temperatur
-- luftfuktighet
-- vindstyrke (m/s)
-- vindretning
+Skriv inn en by, så får du se temperatur, følt temperatur, luftfuktighet og vind. Værdataene kommer fra [Open-Meteo](https://open-meteo.com/).
 
-Værdataene hentes fra [Open-Meteo](https://open-meteo.com/).
+## Slik kjører du den
 
-## Kjør med Docker
+Har du Docker installert, holder det med denne kommandoen:
 
-Bygg imaget:
+```
+docker run -it --rm husseinma/weather-app:1.0
+```
+
+Vil du bygge den selv fra koden:
 
 ```
 docker build -t weather-app .
-```
-
-Start appen:
-
-```
 docker run -it --rm weather-app
-```
-
-## Kjør fra Docker Hub
-Du kan også kjøre den ferdige versjonen uten å bygge selv:
-```
-docker run -it --rm husseinma/weather-app:1.0
 ```
