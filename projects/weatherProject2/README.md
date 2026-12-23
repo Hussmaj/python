@@ -2,7 +2,13 @@
 
 Et Python-prosjekt jeg laget for å lære å hente data fra et API og kjøre et program i Docker.
 
-Skriv inn en by, så får du se temperatur, følt temperatur, luftfuktighet og vind. Værdataene kommer fra [Open-Meteo](https://open-meteo.com/).
+Skriv inn en by, så får du se temperatur, følt temperatur, luftfuktighet og vind.   
+Værdataene kommer fra [Open-Meteo](https://open-meteo.com/).
+
+## Filene
+
+- `mainNew.py` – starter programmet og henter dataene fra API-ene  
+- `functions.py` – henter ut værverdiene og skriver dem ut
 
 ## Slik kjører du den
 
