@@ -10,14 +10,14 @@ Målet er å bli tryggere på å bruke Python til å løse praktiske oppgaver og
 
 
 ## Øvings programmerer
-* [Program for daglig kaffeinntak](projects/caffeineProject/README.md)
-* [Oversikt over jobbsøking](projects/jobsearchProject/README.md)
-* [Filorganisering](projects/fileOrganizer/main.py) - Sorterer filer inn i 4 mapper: CV, Images, PDF og Komprimerte mapper.
+* [Program for daglig kaffeinntak](practiceOppgaver/caffeineProject/README.md)
+* [Oversikt over jobbsøking](practiceOppgaver/jobsearchProject/README.md)
+* [Filorganisering](practiceOppgaver/fileOrganizer/main.py) - Sorterer filer inn i 4 mapper: CV, Images, PDF og Komprimerte mapper.
 * [Filorganisering v02](projects/fileOrganizer/newMain.py) - Sorterer filene etter hvilket år de er opprettet.
 * [Filorganisering v03](projects/fileOrganizer/newMain2.py) - Sorterer filene etter år og måned.
-* [Weather program](projects/weatherProject/main.py) - Viser dagens værvarsel i Oslo (temperatur, luftfuktighet, vindhastighet og vindretning).
-* [Weather program v02](projects/weatherProject/main.py) - Forbedret og mer strukturert kode.
-* [Weather program v03](projects/weatherProject/main3.py) - Brukeren kan velge by selv.
+* [Weather program](practiceOppgaver/weatherProject/main.py) - Viser dagens værvarsel i Oslo (temperatur, luftfuktighet, vindhastighet og vindretning).
+* [Weather program v02](practiceOppgaver/weatherProject/main.py) - Forbedret og mer strukturert kode.
+* [Weather program v03](practiceOppgaver/weatherProject/main3.py) - Brukeren kan velge by selv.
 
 ## Læringsutbytte
 **Filmanipulering**
