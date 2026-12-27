@@ -17,10 +17,3 @@ Har du Docker installert, holder det med denne kommandoen:
 ```
 docker run -it --rm husseinma/weather-app:1.0
 ```
-
-Vil du bygge den selv fra koden:
-
-```
-docker build -t weather-app .
-docker run -it --rm weather-app
-```
