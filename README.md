@@ -5,9 +5,11 @@
 Målet er å bli tryggere på å bruke Python til å løse praktiske oppgaver og utvikle egne løsninger, og å bli kjent med ulike biblioteker og verktøy som kan brukes i fremtidige prosjekter.
 
 ## Linker til fullførte prosjekter
-* [Weather program v04](projects/weatherProject2/README.md) - Brukeren velger by selv, henter data fra API og kjører i Docker.
+* [Weather program](projects/weatherProject2/README.md) - Brukeren velger by selv, henter data fra API og kjører i Docker.
+* [Filorganisering](projects/fileOrganizer/newMain2.py) - Sorterer filene etter år, måned og inn i 4 mapper: CV, Images, PDF og Komprimerte mapper..
 
-## Linker til øvingsprosjekter
+
+## Øvings programmerer
 * [Program for daglig kaffeinntak](projects/caffeineProject/README.md)
 * [Oversikt over jobbsøking](projects/jobsearchProject/README.md)
 * [Filorganisering](projects/fileOrganizer/main.py) - Sorterer filer inn i 4 mapper: CV, Images, PDF og Komprimerte mapper.
